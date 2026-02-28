@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #del{
+            border: 2px solid black;
+            width: 80vw;
+            height: 70vh;
+            justify-items:center;
+            background-color: white;
+        }
+        #cen{
+            display: flex;
+            justify-content:space-evenly;
+            align-items:center;
+            height: 100vh;
+        }
+        div>nav{
+            margin-top: 50px;
+            margin-bottom:50px;
+            display: flex;
+            justify-items: center;
+              height: 100px;
+            /* border: 2px solid black; */
+             
+        }
+        /* #del{
+            width: 60vw;
+            height: 60vh;
+            justify-content:space-evenly;
+            justify-items:center;
+
+
+        } */
+        #child1,#child2,#child3{
+            height: 100;
+            /* border: 2px solid black; */
+            display: flex;
+             align-items: center;
+            justify-content: space-between;
+
+        }
+          #child11,#child12,#child13{
+            height: 100px;
+            width: 350px;
+            /* border: 2px solid black; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding-right: 30px;
+          }
+          #child11{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+          }
+          a{
+            text-decoration:none;
+            /* color: white */
+          }
+          #child1{
+            background-color: black;
+          }
+          div>input{
+            width: 250px;
+            height: 50px;
+          }
+          div>button{
+            width: 250px;
+            height: 50px;
+          }
+          #child3>a{
+            color: black;
+          }
+          #child1 a{
+            color: white;
+          }
+          #child2 a{
+            color: white;
+          }
+          #child3 a{
+            color: black;
+          }
+
+    </style>
+</head>
+<body style="background-color: black;">
+    <div id="cen" style="background-color: black;">
+    <div id="del" style="justify-items:space-evenly;">
+    <nav id="child1">
+        <div id="child11" style="width: 350px;">
+            <a href="">Brand</a>
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Product</a>
+        </div>
+        <div id="child12">
+            <input placeholder="Search"/>
+        </div>
+        <div id="child13">
+            <button> Search</button>
+        </div>
+    </nav>
+    <nav id="child2" style="background-color: blue;">
+         <div id="child11" style="width: 350px;">
+             <a href="">Brand</a>
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Product</a>
+        </div>
+        <div id="child12">
+            <input placeholder="Search"/>
+        </div>
+        <div id="child13">
+           <button> Search</button>
+        </div>
+    </nav>
+    <nav id="child3" style="background-color: white;">
+         <div id="child11" style="width: 350px;" >
+             <a href="">Brand</a>
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Product</a>
+        </div>
+        <div id="child12">
+            <input placeholder="Search"/>
+        </div>
+        <div id="child13">
+           <button> Search</button>
+        </div>
+
+    </nav>
+    </div>
+    </div>
+</body>
+</html>
